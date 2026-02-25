@@ -1,0 +1,14 @@
+__pycache__/
+venv/
+data_files/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyzwz
+*.pyzwzw
+chroma_db/
+chroma_db/*
